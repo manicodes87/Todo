@@ -1,10 +1,10 @@
+from src.Todo.app import TodoApp
+
+
 def main():
-    say_hello()
+    app = TodoApp()
+    app.run()
 
-
-def say_hello():
-    print("Hello from todo!")
-    print("kfjaljfl")
 
 if __name__ == "__main__":
     main()
