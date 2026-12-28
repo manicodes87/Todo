@@ -1,7 +1,40 @@
-.main-layout-container {
-  border: ascii solid red;
+#main-menu-container {
+  width: 100%;
+  height: 100%;
+  border: solid white round;
+  margin: 1;
 }
 
-.sub-layout-container {
-  border: ascii solid green;
+.main-menu-layout-h {
+  padding: 1;
+}
+
+.main-menu-layout-h:odd {
+  max-height: 3;
+}
+
+.main-menu-layout-h:first-child > Label {
+  height: 100%;
+}
+
+.main-menu-layout-h:first-child Horizontal {
+  align: right middle;
+  height: 100%;
+}
+
+.main-menu-layout-h:even {
+  border-bottom: solid whitesmoke;
+  border-top: solid whitesmoke;
+}
+
+.main-menu-layout-h:last-child > Label {
+  margin-left: 2;
+}
+
+.main-menu-layout-h:last-child {
+  align: center middle;
+}
+
+.main-menu-layout-h:last-child > Label:first-child {
+  margin-left: 0;
 }
